@@ -1,6 +1,6 @@
 # Primeiro Pull Request
 
-Este repositório serve para eu pratcar a criação do meu primeiro Pull Request no GitHub.
+Este repositório serve para eu praticar a criação do meu primeiro Pull Request no GitHub.
 
 ## Sobre
 
